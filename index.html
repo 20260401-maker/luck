@@ -1,1 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>luck</title>
+    <style>
+        body {
+            text-align: center;
+            font-size: 2rem;
+            margin-top: 20%;
+        }
+    </style>
+</head>
+<body>
+    <p id="message">🐾운세를 알려주겠다냥..🐾</p>
+    <button onclick="showRandomMessage()">눌러서 확인하기</button>
+
+    <script>
+        function showRandomMessage() {
+            const messages = [
+                "오늘의 운세는 빵점ㅠㅠ 운이 없네염",
+                "오늘의 운세는 77점! 완전 럭키비키✨",
+                "오늘의 운세는 99점! 행운이 가득할고양🍀",
+                "오늘의 운세는 감점ㅋ",
+                "오늘의 운세는 31점.. 똥밟아"
+            ];
+            document.getElementById("message").innerText = messages[Math.floor(Math.random() * messages.length)];
+        }
+    </script>
+</body>
+</html>
 
